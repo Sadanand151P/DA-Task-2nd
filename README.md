@@ -1,0 +1,1 @@
+Performing EDA helps to better understand the dataset, avoid incorrect assumptions, and prepare data for machine learning, analytics, or reporting. It ensures the analysis is accurate, reliable, and meaningful.
